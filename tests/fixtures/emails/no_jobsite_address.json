@@ -1,0 +1,9 @@
+{
+  "inbox": "cseservice",
+  "message_id": "<synthetic-0001@example.test>",
+  "conversation_id": "synthetic-conv-0001",
+  "received_at": "2026-12-14T15:02:00Z",
+  "from": "facilities@example.test",
+  "subject": "Breaker keeps tripping in break room",
+  "body": "Hi,\n\nThe breaker for our break room keeps tripping whenever the microwave and coffee maker run together. Can someone come out this week?\n\nPhone: 602-555-0147\n\nThanks,\nJordan Lee\nExample Property Group"
+}

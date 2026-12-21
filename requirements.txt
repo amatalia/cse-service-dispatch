@@ -1,0 +1,22 @@
+# Install into .venv:
+#   .venv/Scripts/python.exe -m pip install -r requirements.txt
+#
+# Versions shared with PCO_Automation are pinned to the same numbers.
+
+# --- HTTP layer (web/api.py) ------------------------------------------------
+fastapi==0.141.1
+uvicorn==0.52.4
+python-dotenv==1.2.3
+
+# --- Microsoft Graph, read only (integrations/graph_mail.py) ----------------
+requests==2.34.2
+azure-identity==1.25.3
+
+# --- Postgres (SQLite locally and in tests) ---------------------------------
+SQLAlchemy==2.1.10
+psycopg[binary]==3.3.10
+
+# --- Tests ------------------------------------------------------------------
+# httpx is what fastapi.testclient.TestClient is built on.
+pytest==8.3.4
+httpx==0.28.1

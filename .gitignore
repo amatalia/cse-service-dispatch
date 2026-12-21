@@ -1,0 +1,20 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Secrets. Never commit a key.
+.env
+.env.*
+!.env.example
+
+.venv/
+
+# Local databases
+*.db
+*.sqlite3
+var/
+
+# Frontend
+node_modules/
+frontend/dist/
+frontend/*.tsbuildinfo
